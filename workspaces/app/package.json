@@ -64,7 +64,7 @@
         "react-vega": "6.0.1",
         "react-window": "^1.8.5",
         "use-error-boundary": "^1.2.0",
-        "vega": "5.9.2"
+        "vega": "5.32.0"
     },
     "devDependencies": {
         "@babel/core": "^7.9.0",
@@ -101,6 +101,6 @@
         "webpack": "^4.42.0",
         "webpack-bundle-analyzer": "^3.6.0",
         "webpack-cli": "^3.3.11",
-        "webpack-dev-server": "^3.10.3"
+        "webpack-dev-server": "^5.2.4"
     }
 }
